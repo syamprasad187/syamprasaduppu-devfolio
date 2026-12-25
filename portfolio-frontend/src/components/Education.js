@@ -5,19 +5,19 @@ const education = [
   {
     degree: "Bachelor of Technology in Computer Science and Engineering",
     period: "2022–2026",
-    org: "Koneru Lakshmaiah Education Foundation, Vaddeswaram",
-    cgpa: "9.27"
+    org: "Koneru Lakshmaiah Education Foundation, Guntur, Andhra Pradesh",
+    cgpa: "9.14"
   },
   {
     degree: "Higher Secondary Certificate",
     period: "2020–2022",
-    org: "Sri Gayatri Junior College, Vijayawada",
+    org: "SR Junior College, Vijayawada, Andhra Pradesh",
     cgpa: "8.38"
   },
   {
     degree: "Secondary School Certificate",
     period: "2019–2020",
-    org: "Swarna Bharathi High School, Vijayawada",
+    org: "Swarna Bharathi Smart (EM) HS, Vijayawada, Andhra Pradesh",
     cgpa: "9.43"
   }
 ];

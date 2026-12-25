@@ -10,12 +10,9 @@ import Footer from './components/Footer';
 import WorkExperience from './components/WorkExperience';
 import Certifications from './components/Certifications';
 import Achievements from './components/Achievements';
-
-
+import CodingProfiles from './components/CodingProfiles';
 import AOS from 'aos';
 import 'aos/dist/aos.css';
-
-
 
 function App() {
   const [darkMode, setDarkMode] = useState(() =>
@@ -36,11 +33,12 @@ function App() {
       <Hero />
       <About />
       <Skills />
-      <Certifications/>
+      <Certifications />
       <Projects />
       <WorkExperience />
       <Education />
-      <Achievements/>
+      <Achievements />
+      <CodingProfiles />
       <Contact />
       <Footer />
     </div>
