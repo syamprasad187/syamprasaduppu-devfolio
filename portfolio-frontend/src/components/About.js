@@ -9,19 +9,20 @@ export default function About() {
   return (
     <section className="py-12 px-4 bg-white dark:bg-gray-900 text-gray-800 dark:text-gray-100" id="about">
       <h2 className="text-3xl font-bold mb-4">About Me</h2>
-      <p>
-        I am a B.Tech (CSE) student at Koneru Lakshmaiah Education Foundation (CGPA: 9.27), passionate about software engineering, full-stack development, and cloud technologies. I enjoy building scalable, efficient software and collaborating in agile teams.
-      </p>
+      <div className="max-w-4xl space-y-4 leading-relaxed">
+        <p>
+          I am a Backend Engineer who builds scalable, reliable services in Java and Go. At PharmEasy, I delivered production features as part of the B2C Consumer Pre-Cart team, directly impacting the experience of 10 million+ users and contributing to business revenue.
+        </p>
+        <p>
+          I enjoy turning business requirements into well-designed backend systems, and I am particularly interested in distributed systems and scalable architecture.
+        </p>
+      </div>
 
-      {/* Resume Link */}
-      <p className="mt-4">
-        Feel free to get in touch or view my resume to learn more about my qualifications:
-      </p>
       <button 
         onClick={openModal} 
-        className="mt-4 inline-block py-2 px-6 bg-blue-600 text-white font-semibold rounded-lg hover:bg-blue-700"
+        className="mt-6 inline-block py-2 px-6 bg-blue-600 text-white font-semibold rounded-lg hover:bg-blue-700"
       >
-        View My Resume
+        View Resume
       </button>
 
       {/* Modal - Only visible if isModalOpen is true */}
@@ -34,7 +35,7 @@ export default function About() {
             >
               X
             </button>
-            <h3 className="text-xl font-bold mb-4">My Resume</h3>
+            <h3 className="text-xl font-bold mb-4">Resume</h3>
             <iframe
               src="/Syam_Prasad_Uppu_Resume.pdf"
               width="100%"

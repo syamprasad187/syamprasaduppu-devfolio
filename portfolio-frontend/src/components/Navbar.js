@@ -4,7 +4,7 @@ import { Moon, Sun } from 'lucide-react';
 export default function Navbar({ darkMode, setDarkMode }) {
   return (
     <nav className="bg-white dark:bg-indigo-950 text-indigo-900 dark:text-white shadow-md p-4 px-8 flex justify-between items-center sticky top-0 z-50">
-      <div className="text-2xl font-extrabold tracking-tight">Syam Prasad Uppu</div>
+      <a href="#hero" className="text-2xl font-extrabold tracking-tight">Syam Prasad Uppu</a>
       <div className="flex items-center space-x-6 text-sm font-medium">
         <a href="#about" className="hover:text-indigo-500 dark:hover:text-indigo-300 transition">About</a>
         <a href="#skills" className="hover:text-indigo-500 dark:hover:text-indigo-300 transition">Skills</a>
