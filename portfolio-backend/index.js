@@ -6,7 +6,7 @@ require('dotenv').config();
 const app = express();
 
 const corsOptions = {
-  origin: 'https://syamprasaduppu-devfolio.vercel.app/',
+  origin: 'https://syamprasaduppu-devfolio.vercel.app',
   methods: ['GET', 'POST'],
   allowedHeaders: ['Content-Type'],
 };

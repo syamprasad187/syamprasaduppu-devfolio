@@ -49,7 +49,7 @@ export default function Contact() {
           onChange={handleChange}
           required
         />
-        <button type="submit" className="bg-indigo-700 text-white px-6 py-2 rounded hover:bg-indigo-900 transition">Submit</button>
+        <button type="submit" className="bg-indigo-700 text-white px-6 py-2 rounded hover:bg-indigo-900 transition">Send</button>
         {status && <div className="mt-4 text-center">{status}</div>}
       </form>
     </section>

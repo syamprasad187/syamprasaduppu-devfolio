@@ -5,8 +5,7 @@ const skills = [
   { category: "Web Development & Frameworks", list: ["React.js", "HTML5", "CSS3", "REST APIs", "Spring Boot", "JSP", "Node.js", "Express.js"] },
   { category: "Cloud/Databases", list: ["AWS", "MySQL", "MongoDB", "PostgreSQL"] },
   { category: "Tools & Methodologies", list: ["Postman", "VS Code", "GitHub", "Git", "Docker", "Kubernetes", "Agile", "CI/CD"] },
-  { category: "Soft Skills", list: ["Problem-solving", "Team Management", "Communication", "Adaptability", "Quick Learning"] },
-  { category: "Certifications", list: ["AWS Certified Cloud Practitioner", "Red Hat Certified Enterprise Application Developer"] }
+  { category: "Soft Skills", list: ["Problem-solving", "Team Management", "Communication", "Adaptability", "Quick Learning"] }
 ];
 
 export default function Skills() {
